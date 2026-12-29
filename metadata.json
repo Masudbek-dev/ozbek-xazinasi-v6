@@ -1,0 +1,6 @@
+{
+  "name": "O‘ZBEK XAZINASI",
+  "description": "O‘zbekiston va Markaziy Osiyoning tarixi, madaniy merosi, buyuk siymolari, raqamli kutubxonasi, interaktiv xaritalari va tadqiqot maqolalari platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

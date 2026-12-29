@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+
+Sitemap: https://ozbek-xazinasi-vercel-tayyor-v5.vercel.app/sitemap.xml
